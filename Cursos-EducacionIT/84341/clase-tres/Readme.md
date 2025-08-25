@@ -2,6 +2,8 @@
 
 ## Entrenando mi prompio modelo
 
+### Clasificaciond de Imagenes
+
 1. Crear Grupo de Recursos
 2. Crear el recurso de Custom Vision dentro de AiFoundry
 3. Entrar al portal de https://www.customvision.ai/ una vez creado el recurso
@@ -16,3 +18,13 @@
 12. Publicar el modelo
 13. Modificar las keys y el endpoint en el fuente
 14. Ejecutar el script
+
+### Identificacion de objetos
+
+1. Crearndo un proyecto de identificacion de objetos
+2. Bajar el dataset : https://github.com/MicrosoftLearning/AI-900-AIFundamentals/blob/main/data/vision/road-safety/road-safety.zip
+3. Cargar imagenes
+4. Tagear objetos en imagenes
+5. Entrenar el modelo
+6. Crear el archivo detectar-objetos.psa
+7. Copiar el contenido de : 
