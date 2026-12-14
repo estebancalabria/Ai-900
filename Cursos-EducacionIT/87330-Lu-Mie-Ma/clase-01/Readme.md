@@ -60,3 +60,15 @@
 
 <img width="850" height="422" alt="image" src="https://github.com/user-attachments/assets/1ea57b96-6e89-425f-b6f6-9904d56bbe25" />
 
+* Subscripcion.
+  * Es una cuenta que permite acceder, administrar y pagar por los servicios de Azure
+ 
+* Resource Groups
+  * Contenedores logicos de Recurso de Azure
+ 
+* Forma de Trabajo con los servicios de IA IA
+  * Administracion : permisos, pagos, limites uso, montoreo
+    * Se hace desde el portal de azure
+  * USo
+    * La mayoria de los servicios tienen un portal especifico
+    * En este curso vamos a aprender cuales son los portales especificos de cada servicio de azure
