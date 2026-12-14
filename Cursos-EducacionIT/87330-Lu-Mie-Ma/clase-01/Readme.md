@@ -33,3 +33,9 @@
     * Ingresar en el porta de Azure con el usuario y clave provisto por el proveedor de laboratorios
       * https://portal.azure.com/
     * Nos familiarizamos con Azure
+
+ # Azure
+
+ * Distribucion datacenters en el munso
+
+https://www.researchgate.net/profile/Shashikant-Ilager/publication/353046763/figure/fig2/AS:1043013363068930@1625685172477/Data-Centre-Locations-of-Microsoft-Azure-Cloud.jpg
