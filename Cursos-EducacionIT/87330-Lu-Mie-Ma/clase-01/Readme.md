@@ -2,6 +2,21 @@
 
 # Programa
 
+* Fundamentos basicos de Azure
+* Fundamente de la IA
+* Microsoft Foundry
+  * Los servicios de Azure que tienen que ver con IA
+  * Desplegar modelos de IA generativa
+  * Procesamiento de Voz
+  * Procesamiento de Lenguaje Natural
+  * Vision por Computadora
+  * Machine Learning
+  * https://www.instagram.com/p/DgN6NGAFbRM/?img_index=1
+* Desarrollar Soluciones utilizando esos servicios
+
+* Objetivo
+ * Conocer el ecosistema de IA de azure, entender que servicio ofrece Microsoft y aprender a utilizarlo para desarrollar soluciones practica
+
 # Requisito
 
 * Cuenta de Microsoft
@@ -17,6 +32,11 @@
   * https://labs.xtremelabs.io/
 * Azure Datacenter Tour
   * https://www.youtube.com/watch?v=80aK2_iwMOs
+* Linkedin
+ * https://www.linkedin.com/in/esteban-calabria-7a44401a/
+ * https://www.instagram.com/mct.esteban.calabria/
+
+
  
 # Que hacemos...
 
@@ -38,4 +58,5 @@
 
  * Distribucion datacenters en el munso
 
-https://www.researchgate.net/profile/Shashikant-Ilager/publication/353046763/figure/fig2/AS:1043013363068930@1625685172477/Data-Centre-Locations-of-Microsoft-Azure-Cloud.jpg
+<img width="850" height="422" alt="image" src="https://github.com/user-attachments/assets/1ea57b96-6e89-425f-b6f6-9904d56bbe25" />
+
