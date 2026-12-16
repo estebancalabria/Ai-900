@@ -85,4 +85,3 @@ print("\nModelo:", response.output_text)
 
 <img width="941" height="438" alt="image" src="https://github.com/user-attachments/assets/a6418c99-ad39-4842-bcb4-c0d2ec850eac" />
 
-* 
