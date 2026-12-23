@@ -125,9 +125,19 @@ predictionUrl = input("Ingrese el endpoint")
 predictionKey = input("Ingrese la key")
 img = input("Ingrese la url de la imagen")
 
+import requests
+import json
+
+# Endpoint de Image Analysis
+url = (
+    predictionUrl.rstrip("/")
+    + "/computervision/imageanalysis:analyze"
+    + "?api-version=2024-02-01&features=objects"
+)
+
 # Headers
 headers = {
-    "Prediction-Key": predictionKey,
+    "Ocp-Apim-Subscription-Key": predictionKey,
     "Content-Type": "application/json"
 }
 
@@ -136,25 +146,21 @@ body = {
     "url": img
 }
 
-print("Analyzing image...\n")
+print("\nAnalyzing image...\n")
 
-# Llamar al servicio Custom Vision
+# Llamar al servicio Azure AI Vision
 response = requests.post(
-    predictionUrl,
+    url,
     headers=headers,
     json=body
 )
 
+# Verificar respuesta
 response.raise_for_status()
 
+# Obtener resultado JSON
 prediction = response.json()
 
-# Obtener predicciones
-items = prediction["predictions"]
-
-# Mostrar objetos detectados con probabilidad > 90%
-for item in items:
-    if item["probability"] > 0.9:
-        print(f'{item["tagName"]} ({item["probability"] * 100:.2f}%)')
-        print(item["boundingBox"], "\n")
+# Mostrar JSON formateado
+print(json.dumps(prediction, indent=4, ensure_ascii=False))
 ```
